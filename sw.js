@@ -1,5 +1,5 @@
-/* JuneX 离线缓存 2.2.0（202612150143） */
-const CACHE = 'junex-2.2.0-202612150143';
+/* JuneX 离线缓存 2.2.0（202612150222） */
+const CACHE = 'junex-2.2.0-202612150222';
 const CORE = ['./', 'index.html', 'version.json'];
 
 self.addEventListener('install', e => {
