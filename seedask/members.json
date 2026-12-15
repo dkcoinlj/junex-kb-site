@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-15T17:39:30+08:00",
+ "updated": "2026-12-15T17:40:01+08:00",
  "salt": "seedask-junex-2026",
  "alg": "sha256(salt + phone) 取前 16 位小写 hex",
  "counts": {
