@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "updated": "2026-12-15T17:39:30+08:00",
+ "salt": "seedask-junex-2026",
+ "alg": "sha256(salt + phone) 取前 16 位小写 hex",
+ "counts": {
+  "members": 1,
+  "invites": 2
+ },
+ "members": [
+  {
+   "h": "d889b2b136e4cc9a",
+   "tail": "6826",
+   "joined": 1797313915674,
+   "invited": 0,
+   "root": true
+  }
+ ],
+ "invites": [
+  {
+   "code": "JX-ROOT-2026",
+   "owner": "root",
+   "status": "used",
+   "usedTail": "6826",
+   "created": 1734220800000,
+   "usedAt": 1797313915674
+  },
+  {
+   "code": "JX-SU7Y-MLDY",
+   "owner": "d889b2b136e4cc9a",
+   "status": "unused",
+   "usedTail": null,
+   "created": 1797313915738,
+   "usedAt": null
+  }
+ ]
+}
